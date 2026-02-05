@@ -1,0 +1,132 @@
+.container {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  max-width: 1100px;
+  margin: 30px auto;
+  background-color: #f8fdf8;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.nav {
+  background-color: #2e7d32; /* dark green */
+  padding: 16px;
+  text-align: center;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.link {
+  color: white;
+  text-decoration: none;
+  font-size: 1.25rem;
+  margin: 0 35px;
+  padding: 10px 24px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.link:hover {
+  background-color: #4caf50;
+  color: white;
+}
+
+.main-content {
+  background-color: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.card h1, .card h2, .card h3 {
+  color: #1b5e20;
+  border-bottom: 3px solid #81c784;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+}
+
+.card p, .card ul {
+  line-height: 1.7;
+  color: #333;
+}
+
+.profile-img {
+  border-radius: 50%;
+  display: block;
+  margin: 20px auto;
+  border: 4px solid #81c784;
+}
+
+.contact {
+  font-style: italic;
+  color: #555;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 12px;
+}
+/* Keep all your existing styles */
+
+/* Side-by-side layout: photo left, name + contact right */
+.profile-header {
+  display: flex;
+  align-items: center;
+  gap: 30px;                  /* space between photo and text */
+  margin-bottom: 35px;
+  flex-wrap: wrap;            /* on very small screens, photo goes above */
+}
+
+/* Small photo on the left */
+.profile-photo {
+  width: 140px;               /* small size like your example */
+  height: 140px;
+  border-radius: 50%;         /* perfect circle */
+  object-fit: cover;          /* photo fits nicely inside circle */
+  border: 4px solid #81c784;  /* green border matching your theme */
+  flex-shrink: 0;             /* photo never shrinks */
+}
+
+/* Name and contact on the right */
+.profile-info {
+  flex: 1;                    /* takes remaining space */
+}
+
+.profile-info h1 {
+  margin: 0 0 8px 0;
+  font-size: 2.2rem;
+  color: #1b5e20;
+}
+
+.profile-info .contact {
+  margin: 0;
+  font-style: italic;
+  color: #555;
+  font-size: 1.1rem;
+}
+
+/* Make sure long text doesn't break badly */
+.card p {
+  line-height: 1.7;
+  word-wrap: break-word;      /* prevents very long words from overflowing */
+}
+
+/* Your existing h2 and ul styles are already good */
+.card h2 {
+  color: #1b5e20;
+  border-bottom: 3px solid #81c784;
+  padding-bottom: 8px;
+  margin-bottom: 18px;
+}
+
+ul {
+  padding-left: 25px;
+}
+
+li {
+  margin-bottom: 12px;
+}
